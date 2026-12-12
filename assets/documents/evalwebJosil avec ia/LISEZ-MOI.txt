@@ -1,0 +1,23 @@
+PROJET : SITE VITRINE PEDAGOGIQUE LOUIS VUITTON
+
+FICHIERS A CONSERVER ENSEMBLE
+- index.html : page principale du site
+- style.css : mise en forme et adaptation mobile
+- script.js : ouverture/fermeture du menu sur téléphone
+- produit1.jpg a produit4.jpg : visuels fournis
+- logo-lv.png et Louis-Vuitton-logo.jpg : logos fournis (conserves dans le dossier)
+- presentationlv.pdf : document de présentation fourni
+
+POUR OUVRIR LE SITE
+1. Décompresser le dossier si nécessaire.
+2. Garder tous les fichiers dans le même dossier.
+3. Double-cliquer sur index.html ou l'ouvrir avec un navigateur récent.
+
+A NOTER
+- Une connexion internet est nécessaire pour charger les polices Google Fonts et la carte Google Maps.
+- La carte est intégrée avec une recherche Google Maps sur l'atelier Louis Vuitton à Asnières-sur-Seine. Si le navigateur bloque les contenus intégrés, le bouton « Voir sur Google Maps » reste disponible.
+- Le site est une réalisation étudiante à but pédagogique et n'est pas un site officiel de Louis Vuitton.
+
+
+LIENS DES PRODUITS
+Les quatre visuels de la rubrique « Collections » sont cliquables et ouvrent une page du site officiel Louis Vuitton dans un nouvel onglet. Pour le visuel regroupant plusieurs sacs, le lien mène à la fiche du sac Nano Speedy visible au premier plan. Pour le visuel maquillage, le lien mène à la rubrique officielle La Beauté.
