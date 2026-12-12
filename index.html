@@ -521,16 +521,18 @@
                 <div class="col-lg-8">
                     <div class="contact-form-card">
                         <h4 class="contact-title">Envoyer un message</h4>
-                        <form action="">
+                        <form action="https://formsubmit.co/josilverlandeyounica@gmail.com" method="POST">
                             <div class="form-group">
-                                <input  class="form-control" type="text" placeholder="Nom *" required>
+                                <input class="form-control" type="text" name="Nom" placeholder="Nom *" required>
                             </div>
                             <div class="form-group">
-                                <input class="form-control" type="email" placeholder="Email *" required>
+                                <input class="form-control" type="email" name="Email" placeholder="Email *" required>
                             </div>
                             <div class="form-group">
-                                <textarea class="form-control" id=" placeholder="Message *" rows="7" required></textarea>
-                            </div>
+                                <textarea class="form-control" name="Message" placeholder="Message *" rows="7" required></textarea>
+							</div>	
+							
+							<input type="hidden" name="_subject" value="Nouveau message depuis mon portfolio">
                             <div class="form-group ">
                                 <button type="submit" class="form-control btn btn-primary" >Envoyer un message</button>
                             </div>
